@@ -21,5 +21,27 @@ export const getAllTools = () => [
                 pageNum: { type: 'number', description: '页码，默认1' }
             },
         }
+    },
+    {
+        name: 'fund.stock_search',
+        description: '搜索股票信息，基于东方财富API',
+        inputSchema: {
+            type: 'object',
+            properties: {
+                input: {
+                    type: 'string',
+                    description: '搜索关键字，如股票代码、股票名称或拼音简称',
+                    minLength: 1
+                },
+                count: {
+                    type: 'number',
+                    description: '返回结果数量，默认10，最大50',
+                    minimum: 1,
+                    maximum: 50,
+                    default: 10
+                }
+            },
+            required: ['input']
+        }
     }
 ];

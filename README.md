@@ -1,6 +1,6 @@
 # Fund MCP Server
 
-一个基于 Model Context Protocol (MCP) 的基金知识库服务器，提供基金相关知识的查询和检索功能。
+一个基于 Model Context Protocol (MCP) 的基金知识库服务器，提供基金相关知识的查询和检索功能1。
 
 ## 服务介绍
 

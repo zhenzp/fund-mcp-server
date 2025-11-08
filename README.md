@@ -2,6 +2,10 @@
 
 一个基于 Model Context Protocol (MCP) 的基金知识库服务器，提供基金相关知识的查询和检索功能1。
 
+<a href="https://glama.ai/mcp/servers/@zhenzp/fund-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@zhenzp/fund-mcp-server/badge" alt="Fund Server MCP server" />
+</a>
+
 ## 服务介绍
 
 Fund MCP Server 是一个专门为基金投资领域设计的 MCP 服务器，通过集成外部知识库 API，为用户提供基金知识查询服务。该服务器支持多种部署模式，包括标准 MCP 协议、HTTP REST API 和 Server-Sent Events (SSE) 模式。
